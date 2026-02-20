@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "181850707798",
+    "project_id": "codebare-ec0c3",
+    "storage_bucket": "codebare-ec0c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181850707798:android:8a000f61880683013b68f7",
+        "android_client_info": {
+          "package_name": "com.example.projet_barrecode"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAP2qR_y2O3pVsscQjr79W6SyrC7_ZWApA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
